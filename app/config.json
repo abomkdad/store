@@ -1,0 +1,9 @@
+{
+  "latest": "1.1.0",
+  "minimum": "1.0.0",
+  "androidUrl": "https://abomkdad.github.io/store/app/MAD-Dealers.apk",
+  "iosUrl": "",
+  "notes_ar": "تحسينات في السرعة والصور، وإضافة سريعة للسلة.",
+  "notes_he": "שיפורי מהירות ותמונות, והוספה מהירה לסל.",
+  "branchAuth": false
+}
