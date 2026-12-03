@@ -1,22 +1,19 @@
-
 {
-  "name": "نظام إدخال الطلبات",
-  "short_name": "إدخال الطلبات",
-  "start_url": "/",
+  "id": "./",
+  "name": "MAD مخزن الوكلاء",
+  "short_name": "MAD الوكلاء",
+  "description": "تطبيق طلبات الوكلاء من مخزن MAD",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#1b1b1b",
-  "theme_color": "#d4af37",
-  "description": "تطبيق ويب لتسجيل الطلبات ومتابعتها",
+  "orientation": "portrait",
+  "background_color": "#111827",
+  "theme_color": "#111827",
   "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-large.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
+    { "src": "icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-large.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
