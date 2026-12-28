@@ -1,9 +1,12 @@
 {
-  "latest": "1.2.0",
+  "latest": "1.4.0",
   "minimum": "1.0.0",
   "androidUrl": "https://abomkdad.github.io/store/app/MAD-Dealers.apk",
   "iosUrl": "",
-  "notes_ar": "اسم التطبيق الجديد MAD זכיינים، زر «اطلب نفس الطلب مرة ثانية»، أسماء المنتجات في طلباتي، وبحث أذكى بالكود.",
-  "notes_he": "שם חדש MAD זכיינים, כפתור «להזמין שוב», שמות מוצרים בהזמנות שלי וחיפוש חכם יותר לפי קוד.",
-  "branchAuth": false
+  "notes_ar": "نظام الطلبيات الجديد: حساب شخصي لكل فرع وموظف. الفروع اللي انفتحلها حساب بتدخل من زر «حساب شخصي (النظام الجديد)». الباقي بيضل يطلب عادي.",
+  "notes_he": "מערכת ההזמנות החדשה: חשבון אישי לכל סניף ועובד. סניפים שקיבלו חשבון נכנסים בכפתור «חשבון אישי (המערכת החדשה)». השאר ממשיכים להזמין כרגיל.",
+  "branchAuth": false,
+  "system": "both",
+  "franchiseApi": "https://script.google.com/macros/s/AKfycbz9o0U1J8EUi8_6LYzVeY0HWG5EJ_SlVxCFFfPRNGJo1-qVwGrmWlCztOiblxxC4Da92A/exec",
+  "franchiseWeb": "https://script.google.com/macros/s/AKfycbz9o0U1J8EUi8_6LYzVeY0HWG5EJ_SlVxCFFfPRNGJo1-qVwGrmWlCztOiblxxC4Da92A/exec"
 }
